@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constitution of India - Web Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <!-- Start Screen -->
+        <div id="start-screen" class="screen active">
+            <h1>Constitution of India Quiz</h1>
+            <p>Welcome! Test your knowledge with these MCQs.</p>
+            <div class="info-box">
+                <span id="total-questions-count">0</span> Questions Available
+            </div>
+
+            <div class="settings-box">
+                <label for="unit-select">Select Mode:</label>
+                <select id="unit-select">
+                    <option value="all">Mix (All Units)</option>
+                    <!-- Units will be populated by JS -->
+                </select>
+            </div>
+
+            <button id="start-btn" class="btn primary">Start Quiz</button>
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="screen">
+            <div class="quiz-header">
+                <div class="progress-bar">
+                    <div id="progress" class="progress"></div>
+                </div>
+                <div class="stats">
+                    Questions: <span id="current-question-num">1</span>/<span id="total-qs">50</span>
+                </div>
+                <div class="score-display">
+                    Score: <span id="current-score">0</span>
+                </div>
+            </div>
+
+            <div class="question-container">
+                <h2 id="question-text">Question goes here...</h2>
+            </div>
+
+            <div class="options-container" id="options-container">
+                <!-- Options will be generated here -->
+            </div>
+
+            <div class="quiz-footer">
+                <button id="next-btn" class="btn secondary" disabled>Next Question</button>
+            </div>
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="screen">
+            <h1>Quiz Completed!</h1>
+            <div class="score-box">
+                <p>Your Score</p>
+                <h2 id="final-score">0 / 0</h2>
+            </div>
+            <button id="restart-btn" class="btn primary">Restart Quiz</button>
+        </div>
+    </div>
+
+    <!-- Data Script -->
+    <script src="questions.js"></script>
+    <!-- App Logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>
